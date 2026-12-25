@@ -4,9 +4,9 @@ title: Support
 permalink: /support
 ---
 
-**Friday – Paycheck Budget**
+**Friday – Paycheck Budget**  
 
-Need help? Email **fridaybudgetapp@gmail.com**. I'm a solo developer and I usually reply within 2 working days.
+Need help? Email **[fridaybudgetapp@gmail.com](mailto:fridaybudgetapp@gmail.com)**. I'm a solo developer and I usually reply within 2 working days.
 
 To help me fix a problem faster, please include:
 - What you were doing, and what happened instead

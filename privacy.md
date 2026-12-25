@@ -4,7 +4,7 @@ title: Privacy Policy
 permalink: /privacy
 ---
 
-**Friday – Paycheck Budget**
+**Friday – Paycheck Budget**  
 Last updated: 25 December 2026
 
 Friday is made by Bhautik Thummar, an independent developer ("I", "me"). This policy explains what happens to your information when you use the Friday app on iPhone.
@@ -54,4 +54,4 @@ If this policy changes, I'll update this page and the "Last updated" date above.
 
 ## Contact
 
-Questions about privacy: fridaybudgetapp@gmail.com
+Questions about privacy: [fridaybudgetapp@gmail.com](mailto:fridaybudgetapp@gmail.com)

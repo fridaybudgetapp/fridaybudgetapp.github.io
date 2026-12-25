@@ -1,3 +1,6 @@
 title: Friday – Paycheck Budget
 description: Plan every bill against the paycheck that pays it.
 theme: minima
+header_pages:
+  - privacy.md
+  - support.md
