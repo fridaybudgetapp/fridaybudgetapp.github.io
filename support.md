@@ -14,13 +14,27 @@ To help me fix a problem faster, please include:
 - The app version (in Friday: Settings, at the bottom)
 - A screenshot, if you can
 
-## Common questions
+## Friday Pro and subscriptions
 
-**I bought Friday Pro but it's locked again.**
-Open Friday, go to the Pro screen and tap **Restore Purchase**. Make sure you're signed in with the same Apple ID you used to buy it.
+**What's free, and what's in Pro?**
+The main app is free: your safe-to-spend number, bills, spending and payday reminders. Friday Pro is optional and adds the Home Screen and Lock Screen widgets, Insights and the 12-month paycheck calendar.
+
+**How does the free month work?**
+New subscribers to the yearly plan get the first month free. Two days before it ends, Friday reminds you. If you don't cancel before the trial ends, the yearly price is charged to your Apple ID. The monthly plan has no free trial.
+
+**How do I cancel?**
+On your iPhone, go to Settings > your name > Subscriptions > Friday Pro > Cancel Subscription. You can also open Friday and go to Settings > Manage subscription. If you cancel, Pro stays on until the end of the period you've paid for, or until the end of your free month.
+
+**Can I switch between yearly and monthly?**
+Yes. Go to Settings > your name > Subscriptions > Friday Pro and choose the other plan. Apple handles the switch and tells you when it takes effect.
+
+**I subscribed but Pro is locked.**
+Open Friday and tap **Restore purchase**. It's on the Pro screen and in Settings > Help & feedback. Make sure you're signed in with the same Apple ID you used to subscribe. If you bought the earlier one-time version of Pro, it stays unlocked. Restore works for that too.
 
 **How do I get a refund?**
 Refunds are handled by Apple, not by me. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+## Common questions
 
 **I'm not getting payday or bill reminders.**
 Check iPhone Settings > Notifications > Friday and make sure notifications are allowed. Then check that reminders are switched on inside Friday's settings.
@@ -32,7 +46,7 @@ Open Friday once. The widget refreshes from the app. If it's still wrong, remove
 Your data lives only on your device. If you back up your iPhone with iCloud or a computer and restore it to the new phone, your Friday data comes with it. You can also export your data as a CSV from Friday's settings.
 
 **How do I delete my data?**
-Delete the app. Everything is removed from your iPhone, and there's no copy anywhere else.
+Delete the app. Everything you entered is removed from your iPhone, and there's no copy anywhere else.
 
 **Is my data private?**
-Yes. Everything stays on your iPhone. No account, no tracking. See the [Privacy Policy](/privacy).
+Yes. Your money details stay on your iPhone. There's no account and no tracking. The app sends only a few anonymous usage events (like "setup finished") that never include your amounts, bills or anything you type. See the [Privacy Policy](/privacy).
